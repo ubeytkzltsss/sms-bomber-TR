@@ -21,8 +21,8 @@ Bu çalışma sırasında aşağıdaki yazılım prensipleri uygulanmıştır:
 
 1.  **Depoyu Klonlayın:**
     ```bash
-    git clone [https://github.com/kullaniciadin/proje-adin.git](https://github.com/kullaniciadin/proje-adin.git)
-    cd proje-adin
+    git clone https://github.com/ubeytkzltsss/sms-bomber-TR.git
+    cd sms-bomber-TR
     ```
 
 2.  **Bağımlılıkları Yükleyin:**
